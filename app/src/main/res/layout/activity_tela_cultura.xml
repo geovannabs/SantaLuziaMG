@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:id="@+id/main"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F9F5F0">
+
+    <!-- Card central -->
+    <androidx.cardview.widget.CardView
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_margin="24dp"
+        app:cardCornerRadius="28dp"
+        app:cardElevation="12dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="28dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:gravity="center_horizontal">
+
+                <!-- Imagem histórica -->
+                <ImageView
+                    android:id="@+id/imgcultura"
+                    android:layout_width="match_parent"
+                    android:layout_height="200dp"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/imgcultura"
+                    android:layout_marginBottom="16dp"
+                    android:contentDescription="Imagem histórica de Santa Luzia"
+                    android:clipToOutline="true" />
+
+                <!-- Título Cultura -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Cultura"
+                    android:textSize="26sp"
+                    android:textStyle="bold"
+                    android:fontFamily="serif"
+                    android:textColor="#3E2723"
+                    android:layout_marginBottom="16dp"/>
+
+                <!-- Introdução -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="12dp"
+                    android:lineSpacingExtra="4dp"
+                    android:text="A cultura de Santa Luzia é rica e vibrante, tecida pelas tradições que se misturam desde a história colonial até a contemporaneidade. As manifestações culturais da cidade refletem a fé, o talento e a memória de seu povo, especialmente nas festas religiosas e na valorização do artesanato e da culinária local."
+                    android:textColor="#3E2723"
+                    android:textSize="16sp" />
+
+                <!-- Festa e Tradições -->
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Festas e Tradições"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:layout_marginTop="12dp"
+                    android:layout_marginBottom="6dp"
+                    android:textColor="#3E2723"/>
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="As festas tradicionais são o coração da vida cultural luziense. Entre elas, destacam-se:"
+                    android:textSize="16sp"
+                    android:lineSpacingExtra="4dp"
+                    android:textColor="#3E2723"
+                    android:layout_marginBottom="6dp"/>
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="• Festa de Santa Luzia: A celebração da padroeira, em 13 de dezembro, é o evento mais importante da cidade. A festa atrai milhares de fiéis, com procissões, missas solenes, e uma grande festa popular que inclui barraquinhas, shows e a tradicional feira de artesanato.\n\n• Congado: O Congado em Santa Luzia é uma tradição centenária de matriz africana, que une fé e expressão artística. Os grupos, conhecidos como ternos de Congado, se apresentam em cortejos com danças, cantos e o som de tambores, em homenagem a Nossa Senhora do Rosário e a São Benedito.\n\n• Encenação da Paixão de Cristo: A representação teatral ao ar livre, realizada na Semana Santa, é um evento de grande apelo popular e religioso, atraindo visitantes de toda a região."
+                    android:textSize="16sp"
+                    android:lineSpacingExtra="4dp"
+                    android:textColor="#3E2723"
+                    android:layout_marginBottom="12dp"/>
+
+                <ImageView
+                    android:id="@+id/imgFestas"
+                    android:layout_width="match_parent"
+                    android:layout_height="200dp"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/img_festas"
+                    android:layout_marginBottom="12dp"
+                    android:contentDescription="Imagem de Festas e Tradições"
+                    android:clipToOutline="true" />
+
+                <!-- Artesanato -->
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Artesanato"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:layout_marginTop="12dp"
+                    android:layout_marginBottom="6dp"
+                    android:textColor="#3E2723"/>
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="O artesanato em Santa Luzia é uma forma de expressão artística e de preservação da cultura local. Os artesãos luzienses se destacam, principalmente, na produção de:"
+                    android:textSize="16sp"
+                    android:lineSpacingExtra="4dp"
+                    android:textColor="#3E2723"
+                    android:layout_marginBottom="6dp"/>
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="• Esculturas em madeira: Muitas peças, de temática religiosa e popular, são criadas com grande detalhe e sensibilidade.\n• Cerâmica e argila: O manuseio do barro resulta em vasos, potes e objetos decorativos que refletem a simplicidade e a beleza do cotidiano.\n• Peças em cabaça: As cabaças são transformadas em instrumentos musicais, como chocalhos, e em objetos de decoração únicos e originais."
+                    android:textSize="16sp"
+                    android:lineSpacingExtra="4dp"
+                    android:textColor="#3E2723"
+                    android:layout_marginBottom="12dp"/>
+
+                <ImageView
+                    android:id="@+id/imgArtesanato"
+                    android:layout_width="match_parent"
+                    android:layout_height="200dp"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/img_artesanato"
+                    android:layout_marginBottom="12dp"
+                    android:contentDescription="Imagem de Artesanato"
+                    android:clipToOutline="true" />
+
+                <!-- Gastronomia -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Gastronomia"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:layout_marginTop="12dp"
+                    android:layout_marginBottom="6dp"
+                    android:textColor="#3E2723"/>
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="A culinária luziense é um capítulo à parte na cultura da cidade, misturando sabores do interior de Minas Gerais com toques próprios. Não deixe de provar as delícias locais:"
+                    android:textSize="16sp"
+                    android:lineSpacingExtra="4dp"
+                    android:textColor="#3E2723"
+                    android:layout_marginBottom="6dp"/>
+
+                <ImageView
+                    android:id="@+id/imgGastronomia"
+                    android:layout_width="match_parent"
+                    android:layout_height="200dp"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/img_gastronomia"
+                    android:layout_marginBottom="12dp"
+                    android:contentDescription="Imagem de Gastronomia"
+                    android:clipToOutline="true" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="• Quitandas: Pães de queijo, biscoitos de polvilho, roscas e bolos caseiros, muitas vezes assados em fornos a lenha, são a cara da cozinha regional.\n• Doce de leite: Produzido de forma artesanal, o doce de leite luziense é famoso por sua textura cremosa e sabor inigualável.\n• Comida de roça: Pratos como o feijão-tropeiro, a galinhada e a costelinha de porco são encontrados em restaurantes e eventos locais, trazendo o sabor autêntico de Minas Gerais.\n\nA cultura de Santa Luzia se manifesta nas ruas, nas igrejas e nas casas. É uma herança viva que preserva o passado e constrói o futuro com tradição e criatividade."
+                    android:textSize="16sp"
+                    android:lineSpacingExtra="4dp"
+                    android:textColor="#3E2723"
+                    android:layout_marginBottom="16dp"/>
+
+
+
+                <!-- Botão Voltar -->
+                <Button
+                    android:id="@+id/btnVoltar3"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Voltar"
+                    android:textColor="#3E2723"
+                    android:backgroundTint="#F9F5F0"
+                    android:layout_marginBottom="16dp"
+                    android:textSize="16sp"/>
+
+            </LinearLayout>
+        </ScrollView>
+    </androidx.cardview.widget.CardView>
+</androidx.constraintlayout.widget.ConstraintLayout>

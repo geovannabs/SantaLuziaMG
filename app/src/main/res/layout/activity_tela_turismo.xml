@@ -1,0 +1,274 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:id="@+id/main"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F9F5F0">
+
+    <!-- Card central -->
+    <androidx.cardview.widget.CardView
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_margin="24dp"
+        app:cardCornerRadius="28dp"
+        app:cardElevation="12dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="28dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:gravity="center_horizontal">
+
+                <!-- Título -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Pontos Turísticos"
+                    android:textSize="26sp"
+                    android:textStyle="bold"
+                    android:fontFamily="serif"
+                    android:textColor="#3E2723"
+                    android:layout_marginBottom="16dp"/>
+
+                <!-- Igreja Matriz de Santa Luzia -->
+                <ImageView
+                    android:id="@+id/imgIgrejaMatriz"
+                    android:layout_width="match_parent"
+                    android:layout_height="200dp"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/img_igreja_matriz"
+                    android:layout_marginBottom="8dp"
+                    android:contentDescription="Igreja Matriz de Santa Luzia"
+                    android:clipToOutline="true" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Igreja Matriz de Santa Luzia"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#3E2723"
+                    android:layout_marginTop="8dp"/>
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="A Igreja Matriz é o verdadeiro retrato da fé. Em 1748, o Sargento-Mór Pacheco Ribeiro, em retribuição à cura da sua visão, homenageou a padroeira da cidade, Santa Luzia, com a construção dessa imponente igreja. Em seu interior, julga-se ter obras de Aleijadinho. As pinturas e o suntuoso conjunto de altares barrocos entalhados e recobertos em ouro são de Francisco Lima Serqueira, Felipe Vieira e Mestre Athayde.\nEndereço : Rua Direita com Rua do Serro - Centro | Santa Luzia - MG
+\nTelefone : (31)3641-2146"
+                    android:textSize="16sp"
+                    android:lineSpacingExtra="4dp"
+                    android:textColor="#3E2723"/>
+
+                <!-- Antiga Estação -->
+                <ImageView
+                    android:id="@+id/imgAntigaEstacao"
+                    android:layout_width="match_parent"
+                    android:layout_height="200dp"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/img_antiga_estacao"
+                    android:layout_marginBottom="8dp"
+                    android:contentDescription="Antiga Estação"
+                    android:clipToOutline="true" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Antiga Estação"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#3E2723"
+                    android:layout_marginTop="8dp"/>
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="A edificação, construída em 1893, pertencia à estrada de ferro Central do Brasil.A antiga Estação da E.F.C.B. marco grande progresso para Santa Luzia. Atualmente abriga uma feira de artesanato e a biblioteca pública Professor Francisco Tibúrcio de Oliveira.\nEndereço : Praça Getúli Vargas s/n | Santa Luzia - MG"
+                    android:textSize="16sp"
+                    android:lineSpacingExtra="4dp"
+                    android:textColor="#3E2723"/>
+
+                <!-- Capela do Bonfim -->
+                <ImageView
+                    android:id="@+id/imgCapelaBonfim"
+                    android:layout_width="match_parent"
+                    android:layout_height="200dp"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/img_capela_bonfim"
+                    android:layout_marginBottom="8dp"
+                    android:contentDescription="Capela do Bonfim"
+                    android:clipToOutline="true" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Capela do Bonfim"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#3E2723"
+                    android:layout_marginTop="8dp"/>
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Construída em 1711, a Capela do Bonfim está localizada no Centro Histórico da cidade, onde confluem as Ruas Direita e Floriano Peixoto. A simplicidade da capela revela rara beleza. Em seu interior, encontra-se a imagem do Senhor do Bonfim, esculpida por um escravo em troca de sua alforria.\nEndereço : Inicio Rua Direita | Santa Luzia - MG"
+                    android:textSize="16sp"
+                    android:lineSpacingExtra="4dp"
+                    android:textColor="#3E2723"/>
+
+                <!--  Solar Teixeira da Costa (casa da cultura) -->
+                <ImageView
+                    android:id="@+id/imgSolarTeixeira"
+                    android:layout_width="match_parent"
+                    android:layout_height="200dp"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/img_solar_teixeira"
+                    android:layout_marginBottom="8dp"
+                    android:contentDescription=" Solar Teixeira da Costa (casa da cultura)"
+                    android:clipToOutline="true" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Solar Teixeira da Costa (casa da cultura)"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#3E2723"
+                    android:layout_marginTop="8dp"/>
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Considerado um dos mais belos solares da região, ele foi o quartel general de Teófilo Otoni e cenário do combate contra Duque de Caxias, no ano de 1842. Hoje, conhecido como a Casa da Cultura, ainda tem as marcas das balas disparadas em suas janelas durante o combate. Atualmente, a Casa da Cultura abriga o Museu Histórico Aurélio Dolabella que possui parte do acervo histórico-cultural de Santa Luzia, incluindo peças do cotidiano luziense dos séculos passados e também referências do conteúdo litúrgico representado por relíquias da igreja católica. No museu, encontra-se o maior acervo de partituras musicais barrocas de Minas.\nEndereço : Rua Direita nº 785 | Santa Luzia - MG\nTelefone : (31)3641-5204"
+                    android:textSize="16sp"
+                    android:lineSpacingExtra="4dp"
+                    android:textColor="#3E2723"/>
+
+                <!--  Convento Macaúbas -->
+                <ImageView
+                    android:id="@+id/imgConventoMacaúbas"
+                    android:layout_width="match_parent"
+                    android:layout_height="200dp"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/img_convento_macaubas"
+                    android:layout_marginBottom="8dp"
+                    android:contentDescription="Convento Macaúbas"
+                    android:clipToOutline="true" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Convento Macaúbas"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#3E2723"
+                    android:layout_marginTop="8dp"/>
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="O Mosteiro de Nossa Senhora da Conceição de Macaúbas foi idealizado pelo alagoano Félix da Costa, no início do século XVIII. Inicialmente funcionou como Casa de Recolhimento e foi o primeiro colégio feminino de Minas Gerais , sendo nele educadas as filhas de Chica da Silva. Seu nome é devido as inúmeras palmeiras macaúbas encontradas em seu entorno.\nAtualmente o Mosteiro abriga as monjas concepcionistas da Ordem de Nossa Senhora da Imaculada Conceição, fundada por Santa Beatriz da Silva Menezes.\nMonumento tombado pelo IPHAN (Instituto do Patrimônio Histórico e Artístico Nacional) e pelo IEPHA/MG (Instituto Estadual do Patrimônio Histórico e Artístico de Minas Gerais).\nEndereço : estr. p/ Jaboticatubas, km 38, 14 km | Santa Luzia - MG
+\nTelefone : (31) 3684-2096"
+                    android:textSize="16sp"
+                    android:lineSpacingExtra="4dp"
+                    android:textColor="#3E2723"/>
+
+                <!--  Igreja do Rosário -->
+                <ImageView
+                    android:id="@+id/imgIgrejadoRosário"
+                    android:layout_width="match_parent"
+                    android:layout_height="200dp"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/img_igreja_rosario"
+                    android:layout_marginBottom="8dp"
+                    android:contentDescription="Igreja do Rosário"
+                    android:clipToOutline="true" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Igreja do Rosário"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#3E2723"
+                    android:layout_marginTop="8dp"/>
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Erguida em 1755, a Igreja do Rosário era o local onde se realizam as festas cristãs dos negros que, na época, eram proibidos de freqüentar as igrejas dos brancos. O seu interior é simples e os altares são dedicados a Nossa Senhora do Rosário, Sagrado Coração de Jesus e Nossa Senhora das Dores.\nEndereço : Rua Direita com Rua do Rosário - Centro | Santa Luzia - MG"
+                    android:textSize="16sp"
+                    android:lineSpacingExtra="4dp"
+                    android:textColor="#3E2723"/>
+
+                <!--  Mega Space -->
+                <ImageView
+                    android:id="@+id/imgMegaSpace"
+                    android:layout_width="match_parent"
+                    android:layout_height="200dp"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/img_mega_space"
+                    android:layout_marginBottom="8dp"
+                    android:contentDescription="Mega Space"
+                    android:clipToOutline="true" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Mega Space"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#3E2723"
+                    android:layout_marginTop="8dp"/>
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="O Mega Space é um dos maiores centros de eventos do Brasil. Com mais de de 500 mil m², podendo receber até 200 mil pessoas.Seu espaço amplo e bem planejado têm sido palco de grandes shows, festas de música eletrônica, rodeios, encontros e projetos culturais.\nÉ referência em Minas Gerais também quando o assunto é velocidade. Sua infra-estrutura foi desenvolvida para receber eventos automobilísticos, como Campeonatos de Arrancada, Circuito de Velocidade, Campeonatos de Motocross, Campeonatos de Som etc.\nEndereço : Av. das Indústrias, 3.000 - Dist. Industrial II | Santa Luzia - MG"                    android:textSize="16sp"
+                    android:lineSpacingExtra="4dp"
+                    android:textColor="#3E2723"/>
+
+                <!--  Muro de Pedras (Recanto dos Bravos) -->
+                <ImageView
+                    android:id="@+id/imgMurodePedras"
+                    android:layout_width="match_parent"
+                    android:layout_height="200dp"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/img_muro_pedras"
+                    android:layout_marginBottom="8dp"
+                    android:contentDescription="Muro de Pedras (Recanto dos Bravos)"
+                    android:clipToOutline="true" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Muro de Pedras (Recanto dos Bravos)"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#3E2723"
+                    android:layout_marginTop="8dp"/>
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="O Recanto dos Bravos, conhecido como Muro de Pedras, foi o derradeiro campo de batalha entre as tropas de Teófilo Otoni e Duque de Caxias, no ano de 1842. Durante a batalha, Caxias fingiu se entregar com uma bandeira branca. Os revoltosos acreditaram e baixaram as armas. Foi então que as tropas de seu irmão atacaram na Rua Direita e Caxias voltou ao ataque, no Muro de Pedras. A fortificação de pedras, que já existia no local, serviu de trincheira para os combatentes. O município considerou essa área como de preservação histórica e ambiental, destacando-se o Monumento a Caxias, erguido pelo exército no centenário da Revolução.\nEndereço : Av. Eng. Felipe Gabrigh - 2km | Santa Luzia - MG"
+                    android:lineSpacingExtra="4dp"
+                    android:textColor="#3E2723"/>
+
+                <!-- Botão Voltar -->
+                <Button
+                    android:id="@+id/btnVoltar2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Voltar"
+                    android:textColor="#3E2723"
+                    android:backgroundTint="#F9F5F0"
+                    android:layout_marginBottom="16dp"
+                    android:textSize="16sp"/>
+
+            </LinearLayout>
+        </ScrollView>
+    </androidx.cardview.widget.CardView>
+</androidx.constraintlayout.widget.ConstraintLayout>

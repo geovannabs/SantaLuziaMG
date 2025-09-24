@@ -1,0 +1,25 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Sombra circular -->
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="#FFFFFFFF"/>
+            <size android:width="120dp" android:height="120dp"/>
+            <stroke android:width="2dp" android:color="#D1C4B2"/>
+            <padding
+                android:left="5dp"
+                android:top="5dp"
+                android:right="5dp"
+                android:bottom="5dp"/>
+        </shape>
+    </item>
+
+    <!-- Fundo branco com sombra sutil -->
+    <item android:top="2dp" android:left="2dp" android:right="2dp" android:bottom="2dp">
+        <shape android:shape="oval">
+            <solid android:color="#FFFFFFFF"/>
+            <size android:width="116dp" android:height="116dp"/>
+        </shape>
+    </item>
+
+</layer-list>

@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:id="@+id/main"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F9F5F0">
+
+    <!-- Card central -->
+    <androidx.cardview.widget.CardView
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_margin="24dp"
+        app:cardCornerRadius="28dp"
+        app:cardElevation="12dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="28dp"
+            android:gravity="center_horizontal">
+
+            <!-- Logo -->
+            <FrameLayout
+                android:layout_width="120dp"
+                android:layout_height="120dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/circle_white_shadow"
+                android:padding="8dp"
+                android:clipToPadding="false"
+                android:clipChildren="false">
+
+                <ImageView
+                    android:id="@+id/logoSL"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_margin="10dp"
+                    android:src="@drawable/logosl"
+                    android:scaleType="fitCenter"
+                    android:adjustViewBounds="true"/>
+            </FrameLayout>
+
+
+            <!-- Título elegante -->
+            <TextView
+                android:id="@+id/tvTela"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="28dp"
+                android:fontFamily="serif"
+                android:text="Descubra Santa Luzia"
+                android:textColor="#3E2723"
+                android:textSize="26sp"
+                android:textStyle="bold" />
+
+            <!-- Botões principais com sombra sutil -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnHistoria"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="História"
+                android:textColor="@android:color/white"
+                android:layout_marginBottom="12dp"
+                app:cornerRadius="50dp"
+                android:backgroundTint="#355070"
+                app:iconGravity="textStart"
+                app:iconPadding="8dp"
+                app:iconTint="@android:color/white"
+                android:elevation="6dp"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnTurismo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Turismo"
+                android:textColor="@android:color/white"
+                android:layout_marginBottom="12dp"
+                app:cornerRadius="50dp"
+                android:backgroundTint="#355070"
+                android:elevation="6dp"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnCultura"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Cultura"
+                android:textColor="@android:color/white"
+                android:layout_marginBottom="12dp"
+                app:cornerRadius="50dp"
+                android:backgroundTint="#355070"
+                android:elevation="6dp"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnGeografia"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Geografia e Estatística"
+                android:textColor="@android:color/white"
+                android:layout_marginBottom="28dp"
+                app:cornerRadius="50dp"
+                android:backgroundTint="#355070"
+                android:elevation="6dp"/>
+
+            <!-- Linha de botões secundários -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnLigarPrefeitura"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Ligar Prefeitura"
+                    android:textColor="#355070"
+                    android:layout_marginEnd="8dp"
+                    app:cornerRadius="50dp"
+                    android:backgroundTint="#E0E0E0"
+                    android:elevation="4dp"/>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnAbrirSite"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Abrir Site"
+                    android:textColor="#355070"
+                    app:cornerRadius="50dp"
+                    android:backgroundTint="#E0E0E0"
+                    android:elevation="4dp"/>
+            </LinearLayout>
+
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:id="@+id/main"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F9F5F0">
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_margin="24dp"
+        app:cardCornerRadius="28dp"
+        app:cardElevation="12dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="28dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:gravity="center_horizontal">
+
+                <!-- Imagem Geografia -->
+                <ImageView
+                    android:id="@+id/imgGeografia"
+                    android:layout_width="match_parent"
+                    android:layout_height="200dp"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/img_geografia"
+                    android:layout_marginBottom="16dp"
+                    android:contentDescription="Imagem de Geografia e Estatísticas"
+                    android:clipToOutline="true" />
+
+                <!-- Título principal -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Geografia e Estatísticas"
+                    android:textSize="26sp"
+                    android:textStyle="bold"
+                    android:fontFamily="serif"
+                    android:textColor="#3E2723"
+                    android:layout_marginBottom="16dp"/>
+
+                <!-- RELEVO -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Relevo"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#3E2723"
+                    android:layout_marginTop="12dp"
+                    android:layout_marginBottom="6dp"/>
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="• Colinas suaves com altitudes entre 650 m e 1350 m na parte central e meridional.\n• Solo predominante: rochas arenitognáissicas, suscetíveis à erosão e voçorocas.\n• Porção plana: 10%\n• Porção ondulada: 45%\n• Porção montanhosa: 45%"
+                    android:textSize="16sp"
+                    android:lineSpacingExtra="4dp"
+                    android:textColor="#3E2723"
+                    android:layout_marginBottom="12dp"/>
+
+                <!-- VEGETAÇÃO -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Vegetação"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#3E2723"
+                    android:layout_marginTop="12dp"
+                    android:layout_marginBottom="6dp"/>
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="• Mata tropical perenifólia, antes predominante.\n• Hoje substituída por pastagens, restando capões isolados e matas de galeria ao longo de cursos d'água."
+                    android:textSize="16sp"
+                    android:lineSpacingExtra="4dp"
+                    android:textColor="#3E2723"
+                    android:layout_marginBottom="12dp"/>
+
+                <!-- HIDROGRAFIA -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Hidrografia"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#3E2723"
+                    android:layout_marginTop="12dp"
+                    android:layout_marginBottom="6dp"/>
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="• Rio das Velhas corta o município e divide em duas partes.\n• Principais afluentes: Ribeirão da Mata, Ribeirão Poderoso, Córrego Grajaú, Córrego Cachimbeiro, Córrego Frio, Córrego Santo Antônio, Córrego Andrequicé, Córrego Água Limpa, Córrego Tenente, Quebra Cangalha, Ribeirão das Lajes, Rios Vermelho e Taquaraçu."
+                    android:textSize="16sp"
+                    android:lineSpacingExtra="4dp"
+                    android:textColor="#3E2723"
+                    android:layout_marginBottom="12dp"/>
+
+                <!-- LOCALIZAÇÃO -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Localização"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#3E2723"
+                    android:layout_marginTop="12dp"
+                    android:layout_marginBottom="6dp"/>
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="• Estado: Minas Gerais\n• Macroregião: Campos das Vertentes\n• Mesorregião: Metalúrgica\n• Microrregião: Belo Horizonte\n• Coordenadas: Lat 19º46'13\ S / Long 43º51'02\ O\n• Altitude: 705,26 m"
+                    android:textSize="16sp"
+                    android:lineSpacingExtra="4dp"
+                    android:textColor="#3E2723"
+                    android:layout_marginBottom="12dp"/>
+
+                <!-- MUNICÍPIOS LIMITRÔFES -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Municípios Limítrofes"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#3E2723"
+                    android:layout_marginTop="12dp"
+                    android:layout_marginBottom="6dp"/>
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="• Belo Horizonte: 27 km\n• Sabará: 20 km\n• Taquaraçu de Minas: 41 km\n• Jaboticatubas: 38 km\n• Lagoa Santa: 35 km\n• Vespasiano: 26 km"
+                    android:textSize="16sp"
+                    android:lineSpacingExtra="4dp"
+                    android:textColor="#3E2723"
+                    android:layout_marginBottom="12dp"/>
+
+                <!-- ESTATÍSTICAS -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Estatísticas"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#3E2723"
+                    android:layout_marginTop="12dp"
+                    android:layout_marginBottom="6dp"/>
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="• Área Territorial: 235,079 km² [2024]\n• População (2022): 219.132 pessoas\n• Densidade demográfica: 931,66 hab/km² [2022]\n• População estimada (2025): 230.382 pessoas\n• Escolarização (6 a 14 anos): 98,82% [2022]\n• IDHM: 0,715 [2010]\n• Mortalidade infantil: 10,59 óbitos por mil nascidos vivos [2023]\n• Total de receitas brutas realizadas: R$ 871.988.657,92 [2024]\n• Total de despesas brutas empenhadas: R$ 818.687.259,14 [2024]\n• PIB per capita: R$ 23.863,19 [2021]"
+                    android:textSize="16sp"
+                    android:lineSpacingExtra="4dp"
+                    android:textColor="#3E2723"
+                    android:layout_marginBottom="16dp"/>
+
+                <!-- Botão Voltar -->
+                <Button
+                    android:id="@+id/btnVoltar4"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Voltar"
+                    android:textColor="#3E2723"
+                    android:backgroundTint="#F9F5F0"
+                    android:layout_marginBottom="16dp"
+                    android:textSize="16sp"/>
+
+            </LinearLayout>
+        </ScrollView>
+    </androidx.cardview.widget.CardView>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:id="@+id/main"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F9F5F0">
+
+    <!-- Card central -->
+    <androidx.cardview.widget.CardView
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_margin="24dp"
+        app:cardCornerRadius="28dp"
+        app:cardElevation="12dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="28dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:gravity="center_horizontal">
+
+
+                <!-- Imagem histórica -->
+                <ImageView
+                    android:id="@+id/imghistoria"
+                    android:layout_width="match_parent"
+                    android:layout_height="200dp"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/imghistoria"
+                    android:layout_marginBottom="16dp"
+                    android:contentDescription="Imagem histórica de Santa Luzia"
+                    android:clipToOutline="true" />
+
+                <!-- Título -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="História do Município"
+                    android:textSize="26sp"
+                    android:textStyle="bold"
+                    android:fontFamily="serif"
+                    android:textColor="#3E2723"
+                    android:layout_marginBottom="16dp"/>
+
+                <!-- Tópicos históricos -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Origem"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:layout_marginTop="8dp"
+                    android:textColor="#3E2723"/>
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="A história do município originou-se com aventureiros que em busca de riquezas, descobriram Santa Luzia. Tudo começou, em 1692, durante o ciclo do ouro. Uma expedição dos remanescentes da bandeira de Borba Gato implantou o primeiro núcleo da Vila, as margens do rio das Velhas, no garimpo de ouro de aluvião. Com a enchente do rio, o pequeno vilarejo mudou-se para o alto da colina, onde, hoje, é o Centro Histórico da cidade. Em 1697, ergueu-se o definitivo povoado, que recebeu o nome de Bom Retiro. Mais de 150 anos depois, em 1856, o povoado foi emancipado e desmembrado de Sabará e a partir de 1924, passou a se chamar Santa Luzia.\nCom o fim da exploração do ouro, Santa Luzia tornou-se um importante centro comercial, ponto de parada dos tropeiros que vinham negociar e comprar mercadorias. Na rua do Comércio, no bairro da Ponte, existia um porto para os barcos que navegavam pelo Rio das Velhas, transportando mercadorias comercializadas em Minas Gerais. Assim, Santa Luzia passa a ser um ponto de referência do comércio, cultura e arte. O Distrito de São Benedito, na década de 50, começou a ser povoado. Mais tarde foram construídos, no local, grandes conjuntos habitacionais o Cristina e o Palmital e ocorreu a expansão do comércio."
+                    android:textSize="16sp"
+                    android:lineSpacingExtra="4dp"
+                    android:textColor="#3E2723"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Cidade Imperial"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:layout_marginTop="8dp"
+                    android:textColor="#3E2723"/>
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="O imperador D. Pedro II, em visita a Santa Luzia em 1881, ficou hospedado no Solar da Baronesa, um centro de referência social e cultural do século XVI, localizado na Rua Direita, no Centro Histórico. A visita foi registrada, pelo imperador, através de desenho de um trecho do centro histórico da cidade. Esse desenho foi a prova histórica que concedeu ao município o título de cidade imperial."
+                    android:textSize="16sp"
+                    android:lineSpacingExtra="4dp"
+                    android:textColor="#3E2723"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Padroeira da Cidade"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:layout_marginTop="8dp"
+                    android:textColor="#3E2723"/>
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Conta a história, que um pescador chamado Leôncio, que tinha problemas na visão, observou um objeto brilhando no rio, enterrado na areia. Quando pegou era a imagem de Santa Luzia, a santa protetora dos olhos, e assim se deu o primeiro milagre da santa, já que na mesma hora ele volta a enxergar. A imagem foi levada para a primeira capela do arraial, tornando-se a padroeira do município. O Sargento- Mór Pacheco Ribeiro, que morava em Portugal, ao ficar cego, fez uma promessa a Santa Luzia das Minas Gerais, que se voltasse a enxergar viria para a cidade. Como recebeu o milagre, ele se mudou com suas três filhas para Santa Luzia e construiu o templo, onde hoje está a Igreja Matriz, localizada na Rua Direita, no Centro Histórico. Revolução Liberal de 1842 Um fato importante que marcou a história da cidade, foi a Revolução Liberal de 1842. O casarão, onde abriga hoje a Casa da Cultura, antigo Solar Teixeira da Costa, foi o quartel-general dos revolucionários e ainda guarda as marcas de balas em suas janelas. A batalha final foi travada no Muro de Pedras, entre as tropas do revolucionário Teófilo Otoni e do governista Duque de Caxias."
+                    android:textSize="16sp"
+                    android:lineSpacingExtra="4dp"
+                    android:textColor="#3E2723"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Povoamento"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:layout_marginTop="8dp"
+                    android:textColor="#3E2723"/>
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Por volta de 1700 já havia registro da existência da povoação de Santa Luzia. Embora também tenha tido suas atividades de mineração, cedo se firmou como centro de indústrias rudimentares e como entreposto comercial, postado no rumo entre Sabará e o distrito dos Diamantes. Hoje possui um pequeno núcleo histórico com algumas construções antigas do fim do século XVIII. Um registro de 1761 que pedia a elevação do arraial à categoria de vila, apresenta como credencial para tal o fato da localidade apresentar duas grandes igrejas, mais cinco nas cercanias. O arraial só conseguiu ir a vila 86 anos depois (1847), desmembrado de Sabará que então já era cidade. Foi aqui que se travou a batalha que pôs termo à famosa revolução liberal mineira de 1842, quando as tropas legalistas, comandadas pelo coronel Lima e Silva (futuro duque de Caxias) venceu Teófilo Otoni e seus parceiros. A Vila de Santa Luzia foi visitada por Richard Francis Burton em 1867, vindo de Sabará de canoa, navegando o Rio das Velhas. Hospedou-se num hotel que considerou muito precário mas barato. Teve sua atenção despertada pelo grande número de prostíbulos estabelecidos na vila apesar dela ser tida como sede de um santuário. Comentou, porém, ter ouvido falar que esse comércio ali era menos próspero do que em Curvelo. Registrou a existência da igreja matriz e da igreja de N. S. do Rosário. Uma atração extra de Santa Luzia é o convento de Macaúbas, fundado pelos irmãos Manuel e Felix da Costa Soares em 1714. O convento, devido à proibição da existência de obras de ordem segunda em Minas, não era propriamente um convento mas sim uma casa de recolhimento. Só foi devidamente regulamentado no final do século XVIII. A instituição também foi visitada por Burton que anotou que a construção que visitara era de 1745 e não a primitiva."
+                    android:textSize="16sp"
+                    android:lineSpacingExtra="4dp"
+                    android:textColor="#3E2723"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Dados Gerais"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:layout_marginTop="8dp"
+                    android:textColor="#3E2723"/>
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Data de Criação: 18/03/1847\nPadroeira: Santa Luzia\nFesta da Padroeira: 13/12\nAniversário: 18 de março\nPopulação: 219.132 habitantes (IBGE 2022) "
+                    android:textSize="16sp"
+                    android:lineSpacingExtra="4dp"
+                    android:textColor="#3E2723"
+                    android:layout_marginBottom="16dp"/>
+
+                <!-- Botão Voltar -->
+                <Button
+                    android:id="@+id/btnVoltar"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Voltar"
+                    android:textColor="#3E2723"
+                    android:backgroundTint="#F9F5F0"
+                    android:layout_marginBottom="16dp"
+                    android:textSize="16sp"/>
+
+            </LinearLayout>
+        </ScrollView>
+    </androidx.cardview.widget.CardView>
+</androidx.constraintlayout.widget.ConstraintLayout>
